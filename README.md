@@ -8,7 +8,8 @@ and transform them into [GeoJSON](https://geojson.org/) for convenience.
 
 > [!NOTE]
 > Since 2026-10-26, ukrepeater.net has not served the CSV to automated requests,
-> so the data here is from the last successful fetch.
+> so scheduled scraping is turned off and the data here is from the last successful fetch.
+> The workflow can still be run manually.
 
 See the data in map form at https://github.com/doismellburning/packet-map/ / https://doismellburning.github.io/packet-map/etcc-packet-map.html,
 or copy-paste it into https://geojson.io/ for exploration.
